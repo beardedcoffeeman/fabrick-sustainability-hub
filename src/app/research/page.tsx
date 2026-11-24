@@ -14,6 +14,9 @@ import {
 import { EmailCaptureInline } from "@/components/research/EmailCaptureForm";
 import { MODELS as AI_MODELS, STUDY } from "@/components/research/aiStudyData";
 
+// Models in the top group are tied, so the listing quotes the group, not a winner.
+const AI_LEAD = AI_MODELS.filter((m) => m.band === 1);
+
 export const metadata: Metadata = {
   title: "Original UK Construction Research | Pulse by Fabrick",
   description:
@@ -49,8 +52,8 @@ const researchStudies = [
   {
     slug: "ai-construction-search",
     title: "How Accurate is AI for UK Construction?",
-    status: "Updated July 2026",
-    description: `Fabrick put ${STUDY.questions.toLocaleString()} technical UK construction questions to ${STUDY.models} AI models across ${STUDY.categories} categories, including the newest releases from Anthropic, OpenAI, Google and Moonshot. ${AI_MODELS[0].name} led at ${AI_MODELS[0].score}%. Paid models beat free by ${STUDY.gapPp} percentage points. Every answer graded blind by two AI judges, with the exact model versions published.`,
+    status: "Updated November 2026",
+    description: `Fabrick put ${STUDY.questions.toLocaleString()} technical UK construction questions to ${STUDY.models} AI models across ${STUDY.categories} categories. The top ${AI_LEAD.length} scored ${AI_LEAD[AI_LEAD.length - 1].score}% to ${AI_MODELS[0].score}% and are too close to separate. Paid models beat free by ${STUDY.gapPp} percentage points. Every answer marked blind by two AI judges, with the exact model versions published.`,
     statsPreview: `${STUDY.questions.toLocaleString()} questions | ${STUDY.models} AI models | ${STUDY.categories} categories`,
     tags: ["AI", "Accuracy Benchmark", "UK Standards", "Model Comparison"],
     icon: Brain,

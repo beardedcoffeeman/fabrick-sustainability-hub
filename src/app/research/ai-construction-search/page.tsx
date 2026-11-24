@@ -25,16 +25,33 @@ import {
 } from "@/components/research/AIResearchCharts";
 // Imported from the data module rather than the chart component: plain values
 // cannot cross a "use client" boundary into a server component.
-import { MODELS, STUDY, SEPTEMBER } from "@/components/research/aiStudyData";
+import { MODELS, STUDY, SEPTEMBER, CATEGORIES } from "@/components/research/aiStudyData";
 
 // Everything quoted below is derived from the study data rather than typed by
 // hand, so a re-run cannot leave stale figures in the copy.
 const best = MODELS[0];
 const worst = MODELS[MODELS.length - 1];
-const bestErrorRate = ((best.wrong / (best.correct + best.partial + best.wrong)) * 100).toFixed(1);
-const worstErrorRate = ((worst.wrong / (worst.correct + worst.partial + worst.wrong)) * 100).toFixed(1);
-const notFullyRight = (100 - best.score).toFixed(1);
+// Every model is scored on every question. "Correct" and "wrong" count the
+// answers both judges marked that way; everything else, including answers the
+// judges marked differently, is "partial".
+const answered = (m: (typeof MODELS)[number]) => m.correct + m.partial + m.wrong;
+const fewestWrong = MODELS.reduce((a, b) => (b.wrong / answered(b) < a.wrong / answered(a) ? b : a));
+const lowestErrorRate = ((fewestWrong.wrong / answered(fewestWrong)) * 100).toFixed(1);
+const worstErrorRate = ((worst.wrong / answered(worst)) * 100).toFixed(1);
+const marksDropped = (100 - best.score).toFixed(1);
+const bestFullyRight = ((best.correct / answered(best)) * 100).toFixed(1);
+const bestMarkedDown = (((best.partial + best.wrong) / answered(best)) * 100).toFixed(1);
+// Category averages across every model, weakest first.
+const categoryAverages = Object.entries(CATEGORIES)
+  .map(([name, row]) => {
+    const vals = Object.values(row.scores);
+    return { name, avg: vals.reduce((a, b) => a + b, 0) / vals.length };
+  })
+  .sort((a, b) => a.avg - b.avg);
+const weakestCategories = categoryAverages.slice(0, 3);
+const strongestCategory = categoryAverages[categoryAverages.length - 1];
 const leadGroup = MODELS.filter((m) => m.band === 1);
+const leadLow = leadGroup[leadGroup.length - 1].score;
 const bandSizes = MODELS.reduce<Record<number, number>>((acc, m) => {
   acc[m.band] = (acc[m.band] ?? 0) + 1;
   return acc;
@@ -42,13 +59,13 @@ const bandSizes = MODELS.reduce<Record<number, number>>((acc, m) => {
 const largestBand = Math.max(...Object.values(bandSizes));
 // September addendum figures, derived so the copy cannot drift from the data.
 const septemberUp = SEPTEMBER.filter((r) => (r.deltaPp ?? 0) > 0).length;
+const septemberClear = SEPTEMBER.filter((r) => Math.abs(r.deltaPp ?? 0) > STUDY.tieBandPp).length;
 const septemberBestGain = SEPTEMBER.reduce((a, b) => ((b.deltaPp ?? -99) > (a.deltaPp ?? -99) ? b : a));
-const septemberWorstDrop = SEPTEMBER.reduce((a, b) => ((b.deltaPp ?? 99) < (a.deltaPp ?? 99) ? b : a));
 const fmtDelta = (d: number | null) => (d === null ? "n/a" : `${d > 0 ? "+" : ""}${d.toFixed(1)}pp`);
 
 export const metadata: Metadata = {
   title: "How Accurate is AI for UK Construction? | Fabrick Research",
-  description: `Fabrick tested ${STUDY.models} AI models on ${STUDY.questions.toLocaleString()} technical UK construction questions across ${STUDY.categories} categories. ${best.name} led at ${best.score}%. Paid models beat free by ${STUDY.gapPp} percentage points.`,
+  description: `Fabrick tested ${STUDY.models} AI models on ${STUDY.questions.toLocaleString()} technical UK construction questions across ${STUDY.categories} categories. The top ${leadGroup.length} scored ${leadLow}% to ${best.score}% and are too close to separate. Paid models beat free by ${STUDY.gapPp} percentage points.`,
   keywords: [
     "AI construction accuracy",
     "AI model comparison construction",
@@ -70,14 +87,14 @@ const heroStats = [
   { value: STUDY.questions.toLocaleString(), label: "Questions" },
   { value: String(STUDY.models), label: "AI Models" },
   { value: String(STUDY.categories), label: "Categories" },
-  { value: `${best.score}%`, label: "Best Score", accent: true },
+  { value: `${best.score}%`, label: "Top Score", accent: true },
 ];
 
 const methodology = [
   {
     icon: Settings,
-    title: `${STUDY.questions.toLocaleString()} technical questions`,
-    text: `Building regulations, British Standards, health and safety, fire safety, structural design and ${STUDY.categories - 5} other categories. Every answer is tied to a named clause, table or section in a published UK document.`,
+    title: `${STUDY.questions.toLocaleString()} verified questions`,
+    text: `Building regulations, British Standards, health and safety, fire safety, structural design and ${STUDY.categories - 5} other categories. Every reference answer is tied to a named clause, table or section in a published UK document, and was checked against published sources before it was used to mark anything.`,
     accent: "pink" as const,
   },
   {
@@ -88,14 +105,14 @@ const methodology = [
   },
   {
     icon: CheckCircle,
-    title: "Graded blind, by two AIs",
-    text: `Each answer is scored Correct, Partial or Wrong by two models from different vendors, neither told which AI wrote the answer. A score counts only where both agree. They agreed ${STUDY.judgeAgreement}% of the time.`,
+    title: "Marked blind, by two AIs",
+    text: `Each answer is marked Correct, Partial or Wrong by two models from different vendors, neither told which AI wrote the answer. The score is the average of the two marks. They gave the same mark ${STUDY.judgeAgreement}% of the time.`,
     accent: "pink" as const,
   },
   {
     icon: Star,
     title: "Identical prompt for every model",
-    text: "No documents supplied, no web search requested, no follow-up questions. This measures what each model knows unaided, which is how most people actually ask it.",
+    text: "No documents supplied, no web search requested, no follow-up questions. For most models this measures what they know unaided, which is how most people actually ask. The two Perplexity models search the web on every question by design, so their scores include that.",
     accent: "teal" as const,
   },
 ];
@@ -103,8 +120,8 @@ const methodology = [
 const findings = [
   {
     stat: `${best.score}%`,
-    label: "Highest overall score",
-    text: `${best.name} led the field. No model was fully right on more than ${Math.round(best.score)}% of the marks available, which puts a hard ceiling on how far any of them can be trusted unaided.`,
+    label: "Top score",
+    text: `${best.name} had the highest score, with ${best.score}% of the marks available, but ${leadGroup.length} models finished within ${STUDY.tieBandPp} points of each other at the top and should be read as level. Both judges marked ${bestFullyRight}% of its answers fully correct.`,
     accent: "pink" as const,
   },
   {
@@ -114,27 +131,27 @@ const findings = [
     accent: "teal" as const,
   },
   {
-    stat: `${bestErrorRate}%`,
+    stat: `${lowestErrorRate}%`,
     label: "Lowest error rate",
-    text: `Even the best model got ${best.wrong} of ${STUDY.questions.toLocaleString()} questions outright wrong. The weakest, ${worst.name}, got ${worst.wrong} wrong (${worstErrorRate}%).`,
+    text: `Both judges marked ${fewestWrong.wrong} of ${fewestWrong.name}'s ${answered(fewestWrong).toLocaleString()} answers as wrong. For the weakest model, ${worst.name}, it was ${worst.wrong} of ${answered(worst).toLocaleString()} (${worstErrorRate}%).`,
     accent: "pink" as const,
   },
   {
-    stat: `${notFullyRight}%`,
-    label: "Not fully right, best model",
-    text: `Counting partial credit, the leading model still failed to give a complete, correct answer on ${notFullyRight}% of the marks available. That is the number to hold in your head before relying on any of this.`,
+    stat: `${bestMarkedDown}%`,
+    label: "Marked down, top model",
+    text: `At least one judge gave less than full marks to ${bestMarkedDown}% of the top model's answers, roughly one in ${Math.round(100 / Number(bestMarkedDown))}. That is the number to hold in your head before relying on any of this.`,
     accent: "teal" as const,
   },
   {
     stat: `${STUDY.judgeAgreement}%`,
     label: "Inter-judge agreement",
-    text: `Two AI judges from different vendors agreed on ${STUDY.judgeAgreement}% of the ${STUDY.responses.toLocaleString()} answers. Disagreements were excluded rather than settled by picking a favourite judge.`,
+    text: `Two AI judges from different vendors gave the same mark to ${STUDY.judgeAgreement}% of the ${STUDY.responses.toLocaleString()} answers. Where they differed, the answer took the average of the two marks, so every answer counts towards a model's score.`,
     accent: "pink" as const,
   },
   {
     stat: `${STUDY.bands}`,
     label: "Groups, not places",
-    text: `Models within ${STUDY.tieBandPp} percentage points of each other are too close to separate, so the ${STUDY.models} models resolve into ${STUDY.bands} groups. ${leadGroup.length} lead the field; the largest group has ${largestBand} models bunched together in the middle.`,
+    text: `Models within ${STUDY.tieBandPp} percentage points of each other are too close to separate, so the ${STUDY.models} models resolve into ${STUDY.bands} groups. ${leadGroup.length} share the top group; the largest group has ${largestBand} models.`,
     accent: "teal" as const,
   },
 ];
@@ -142,27 +159,27 @@ const findings = [
 const conclusions = [
   {
     title: `Read the table as ${STUDY.bands} groups, not ${STUDY.models} places.`,
-    text: `Models within ${STUDY.tieBandPp} percentage points of each other are tied. ${leadGroup.length} models lead on ${best.score}% to ${leadGroup[leadGroup.length - 1].score}%; the largest group, ${largestBand} models, sits bunched together in the middle. Picking between models inside a band on these numbers would be reading noise.`,
+    text: `Models within ${STUDY.tieBandPp} percentage points of each other are tied. ${leadGroup.length} models share the top group on ${leadLow}% to ${best.score}%, and the largest group holds ${largestBand}. Picking between models inside a group on these numbers would be reading noise.`,
   },
   {
     title: "Useful for recall. Not a substitute for a competent person.",
-    text: `The best model still leaves ${notFullyRight}% of the available marks on the table. For anything that carries safety, regulatory or contractual weight, check the answer against the published document before you act on it.`,
+    text: `The top model still leaves ${marksDropped}% of the available marks on the table. For anything that carries safety, regulatory or contractual weight, check the answer against the published document before you act on it.`,
   },
   {
     title: "Ask for the clause, then go and read it.",
-    text: "These models are strongest at telling you where a requirement lives. Used as a way into a document rather than a replacement for it, they save real time at low risk.",
+    text: "We scored the substance of each answer, not whether the clause number a model quoted was right, so treat a reference as a pointer to check. Used as a way into a document, not a replacement for it, these models save real time at low risk.",
   },
   {
     title: "Pay for the tool if the work matters.",
     text: `A ${STUDY.gapPp} percentage point gap between paid and free is not a rounding error. If AI is touching billable work, the free tier is the wrong place to do it.`,
   },
   {
-    title: "Specialist and paywalled standards remain the weak spot.",
-    text: "Accuracy tracks how freely available a document is. Areas that sit behind paywalls or in niche guidance score consistently worse, and those are often exactly where professionals need help.",
+    title: "Building services, access and energy rules are where models slip most.",
+    text: `Averaged across all ${STUDY.models} models, the lowest scoring categories were ${weakestCategories[0].name} (${weakestCategories[0].avg.toFixed(0)}%), ${weakestCategories[1].name} (${weakestCategories[1].avg.toFixed(0)}%) and ${weakestCategories[2].name} (${weakestCategories[2].avg.toFixed(0)}%), against ${strongestCategory.avg.toFixed(0)}% for ${strongestCategory.name}. Whether a source is free to read does not explain it: the two British Standards categories scored above the freely published Approved Documents on thermal performance and access.`,
   },
   {
-    title: "Newer is not automatically better.",
-    text: `Of the ${STUDY.septemberModels} models added in September 2026, ${septemberUp} scored above the version they replaced and ${STUDY.septemberModels - septemberUp} scored below. The biggest gain was ${septemberBestGain.name} (${fmtDelta(septemberBestGain.deltaPp)}); the biggest fall was ${septemberWorstDrop.name} (${fmtDelta(septemberWorstDrop.deltaPp)}). Check the version, not the headline.`,
+    title: "Newer versions scored higher, most of them by a little.",
+    text: `${septemberUp === STUDY.septemberModels ? `All ${septemberUp}` : `${septemberUp} of the ${STUDY.septemberModels}`} models added in September 2026 scored above the version they replaced. ${septemberClear} of those gains are bigger than the ${STUDY.tieBandPp} point tie band, the largest being ${septemberBestGain.name} (${fmtDelta(septemberBestGain.deltaPp)}). The rest are too small to call, so check the version before assuming an upgrade.`,
   },
   {
     title: "Treat any figure here as a snapshot.",
@@ -190,7 +207,7 @@ export default function AIConstructionSearchPage() {
             </div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-teal px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white">
               <CheckCircle className="h-3 w-3" />
-              Tested July and September 2026
+              Updated November 2026
             </span>
           </div>
 
@@ -199,7 +216,7 @@ export default function AIConstructionSearchPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-gray-400">
             {STUDY.questions.toLocaleString()} questions. {STUDY.models} AI models.{" "}
-            {STUDY.categories} categories. Graded blind, with the workings published.
+            {STUDY.categories} categories. Marked blind, with the workings published.
           </p>
 
           <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-white/10 sm:grid-cols-4">
@@ -223,11 +240,6 @@ export default function AIConstructionSearchPage() {
             Read the full methodology and limitations
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
-
-          <p className="mt-6 max-w-2xl rounded-xl border border-teal/40 bg-teal/10 px-4 py-3 text-sm text-white">
-            <strong>We are updating this study.</strong> Revised results will be published here
-            shortly.
-          </p>
         </div>
       </section>
 
@@ -245,7 +257,8 @@ export default function AIConstructionSearchPage() {
             >
               full methodology
             </Link>{" "}
-            lists every model version, the scoring rubric, and where this study is weak.
+            lists every model version, the scoring rubric, how the answers were verified, and where
+            this study is weak.
           </p>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -282,7 +295,8 @@ export default function AIConstructionSearchPage() {
             <p className="mt-2 text-warm-gray">
               Across {STUDY.questions.toLocaleString()} questions on UK construction standards and
               regulations. Models close enough to be tied are grouped rather than separated by
-              place. Hover any bar for the correct, partial and wrong split.
+              place. Hover any bar for the margin on the score and the correct, partial and wrong
+              split.
             </p>
           </div>
           <AIRankingsChart />
@@ -303,10 +317,10 @@ export default function AIConstructionSearchPage() {
           </h2>
           <p className="mt-2 text-warm-gray">
             The original {STUDY.julyModels} models were tested on 28 July 2026. These{" "}
-            {STUDY.septemberModels} were released afterwards and were run in September against the
-            same {STUDY.questions.toLocaleString()} questions, prompt and blind judges. The July
-            models were not re-run, so each comparison spans two collection dates as well as two
-            versions. The chart above already includes them.
+            {STUDY.septemberModels} were released afterwards and were run in September with the
+            same prompt, and are scored on the same {STUDY.questions.toLocaleString()} questions by
+            the same blind judges. The July models were not re-run, so each comparison spans two
+            collection dates as well as two versions. The chart above already includes them.
           </p>
         </div>
         <div className="overflow-x-auto rounded-2xl bg-white p-4 shadow-sm">
@@ -351,7 +365,7 @@ export default function AIConstructionSearchPage() {
           </table>
         </div>
         <p className="mt-4 max-w-3xl text-sm leading-relaxed text-warm-gray">
-          A change smaller than {STUDY.tieBandPp} percentage points is inside the tie band and should
+          A change of {STUDY.tieBandPp} percentage points or less is inside the tie band and should
           be read as no change. One further model, Grok 4.6, was started but not completed and is not
           included; the{" "}
           <Link
@@ -502,14 +516,15 @@ export default function AIConstructionSearchPage() {
       <section className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="rounded-2xl border border-cream-dark bg-white p-6">
           <p className="text-sm leading-relaxed text-warm-gray">
-            The original {STUDY.julyModels} models were tested on 28 July 2026 and scored the next
-            day. {STUDY.septemberModels} models released since then were tested on 7 and 15 September
-            2026 with the same questions, prompt and judges; the July models were not re-run. In all,{" "}
-            {STUDY.responses.toLocaleString()} answers were scored. The {STUDY.questions.toLocaleString()}{" "}
-            questions were generated against published UK standards and Approved Documents, with each
-            answer tied to a specific clause, table or section; they have not been independently
-            verified by a chartered professional. Answers were graded by two AI models from different
-            vendors, blind to which model produced each answer, and counted only where both agreed.
+            The original {STUDY.julyModels} models were tested on 28 July 2026.{" "}
+            {STUDY.septemberModels} models released since then were tested on 7 and 15 September
+            2026 with the same questions and prompt; the July models were not re-run. The results
+            were last updated in November 2026 and cover {STUDY.responses.toLocaleString()} answers.
+            The {STUDY.questions.toLocaleString()} questions were drafted by AI from published UK
+            standards and Approved Documents, and each reference answer was checked against
+            published sources before it was used; they have not been verified by a chartered
+            professional. Answers were marked by two AI models from different vendors, blind to
+            which model produced each answer, and scored as the average of the two marks.
             Exact model versions, the scoring rubric and the study&apos;s limitations are set out in
             the{" "}
             <Link

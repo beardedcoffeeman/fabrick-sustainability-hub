@@ -51,7 +51,7 @@ export function AIRankingsChart() {
         <strong className="text-navy">Read these as {bands.length} groups, not {data.length} places.</strong>{" "}
         Models within {STUDY.tieBandPp} percentage points of each other are tied, because gaps that
         small sit inside the margin of the scoring method. Hover any bar for the exact model version
-        tested and the models it ties with.
+        tested, the margin on its score and the models it ties with.
       </p>
       {/* Height scales with the model count so bars stay legible as the
           line-up changes between waves. */}
@@ -72,11 +72,11 @@ export function AIRankingsChart() {
                 if (!m) return [`${value}%`, "Score"];
                 const ties = data.filter((d) => d.band === m.band && d.id !== m.id);
                 const tieNote = ties.length
-                  ? ` — tied with ${ties.map((t) => t.name).join(", ")}`
-                  : " — no other model within the tie band";
-                const waveNote = m.wave === "2026-09" ? " — added Sep 2026" : "";
+                  ? `. Tied with ${ties.map((t) => t.name).join(", ")}`
+                  : ". No other model within the tie band";
+                const waveNote = m.wave === "2026-09" ? ". Added Sep 2026" : "";
                 return [
-                  `${value}%  (Correct ${m.correct} | Partial ${m.partial} | Wrong ${m.wrong})${tieNote}${waveNote}`,
+                  `${value}% ±${m.margin}  (Correct ${m.correct} | Partial ${m.partial} | Wrong ${m.wrong})${tieNote}${waveNote}`,
                   m.modelId,
                 ];
               }}
@@ -132,10 +132,12 @@ export function AIPaidFreeChart() {
 // ──────────────────────────────────────────────────
 
 function heatColor(val: number): { bg: string; fg: string } {
-  if (val >= 75) return { bg: "#0d8c87", fg: "#fff" };
-  if (val >= 60) return { bg: "#00BFA5", fg: "#fff" };
-  if (val >= 45) return { bg: "#A8ACA2", fg: "#fff" };
-  if (val >= 30) return { bg: "#FF8C5A", fg: "#fff" };
+  // Steps sit where the scores actually fall: most cells are between 70 and
+  // 100, so wider low steps would paint the whole table one colour.
+  if (val >= 90) return { bg: "#0d8c87", fg: "#fff" };
+  if (val >= 80) return { bg: "#00BFA5", fg: "#fff" };
+  if (val >= 70) return { bg: "#A8ACA2", fg: "#fff" };
+  if (val >= 55) return { bg: "#FF8C5A", fg: "#fff" };
   return { bg: "#FF3D7F", fg: "#fff" };
 }
 

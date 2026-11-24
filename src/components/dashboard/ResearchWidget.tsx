@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { ArrowRight, Brain, Building2, FlaskConical } from "lucide-react";
+import { STUDY } from "@/components/research/aiStudyData";
 
 // ---------------------------------------------------------------------------
 // Compact My Pulse widget listing Fabrick's original research studies.
@@ -22,10 +23,9 @@ const STUDIES = [
   {
     href: "/research/ai-construction-search",
     title: "How accurate is AI for UK construction?",
-    status: "Updated May 2026",
-    blurb:
-      "12 AI models tested on 1,001 technical UK construction questions across 20 categories.",
-    stats: "1,001 questions | 12 AI models | 20 categories",
+    status: "Updated November 2026",
+    blurb: `${STUDY.models} AI models tested on ${STUDY.questions.toLocaleString()} technical UK construction questions across ${STUDY.categories} categories.`,
+    stats: `${STUDY.questions.toLocaleString()} questions | ${STUDY.models} AI models | ${STUDY.categories} categories`,
     icon: Brain,
   },
 ];
