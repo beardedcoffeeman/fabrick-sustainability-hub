@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-12T07:00:00.000Z",
+  "generatedAt": "2026-12-11T07:00:00.000Z",
   "source": {
     "name": "ONS - Output in the Construction Industry",
     "publisher": "Office for National Statistics",
     "url": "https://www.ons.gov.uk/businessindustryandtrade/constructionindustry/datasets/outputintheconstructionindustry",
     "workbook": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/constructionindustry/datasets/outputintheconstructionindustry/current/bulletindataset2.xlsx",
     "table": "Table 2a: volume, seasonally adjusted, by sector",
-    "releaseDate": "2026-11-12",
-    "nextRelease": "11 December 2026",
-    "dataPeriod": "Sep 2026",
+    "releaseDate": "2026-12-11",
+    "nextRelease": "15 January 2027",
+    "dataPeriod": "Oct 2026",
     "unit": "GBP million, chained volume measures, seasonally adjusted",
     "notes": "Great Britain. Chained volume measures (2023 prices), seasonally adjusted. Published monthly, roughly six weeks after the reference month. Contains public sector information licensed under the Open Government Licence v3.0."
   },
@@ -18,11 +18,6 @@
       "name": "All work",
       "cdid": "MV4A",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 18670
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -96,107 +91,112 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 18413
+          "value": 18417
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 18473
+          "value": 18452
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 18551
+          "value": 18532
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 18654
+          "value": 18640
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 18554
+          "value": 18527
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 18575
+          "value": 18610
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 18614
+          "value": 18725
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 18557
+          "value": 18673
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 18624
+          "value": 18791
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 18356
+          "value": 18557
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 18173
+          "value": 18302
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 18043
+          "value": 18119
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 18145
+          "value": 18254
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 18176
+          "value": 18263
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 18472
+          "value": 18517
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 18492
+          "value": 18540
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 18399
+          "value": 18387
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 18352
+          "value": 18246
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 18307
+          "value": 18147
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 18208
+          "value": 18097
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 18349
+          "value": 18190
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 18312
         }
       ]
     },
@@ -205,11 +205,6 @@
       "name": "All new work",
       "cdid": "MV44",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 11312
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -283,107 +278,112 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 10878
+          "value": 10872
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 10841
+          "value": 10818
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 10916
+          "value": 10895
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 10893
+          "value": 10866
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 10927
+          "value": 10926
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 10787
+          "value": 10793
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 10624
+          "value": 10691
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 10689
+          "value": 10798
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 10791
+          "value": 10821
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 10488
+          "value": 10590
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 10322
+          "value": 10379
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 10355
+          "value": 10421
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 10120
+          "value": 10173
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 10131
+          "value": 10160
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 10339
+          "value": 10310
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 10292
+          "value": 10291
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 10294
+          "value": 10270
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 10264
+          "value": 10143
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 10184
+          "value": 10002
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 10036
+          "value": 9867
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 10125
+          "value": 9977
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 10060
         }
       ]
     },
@@ -392,11 +392,6 @@
       "name": "All repair & maintenance",
       "cdid": "MV49",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 7359
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -470,107 +465,112 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 7535
+          "value": 7545
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 7631
+          "value": 7633
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 7635
+          "value": 7637
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 7760
+          "value": 7774
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 7627
+          "value": 7601
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 7788
+          "value": 7817
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 7990
+          "value": 8033
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 7867
+          "value": 7876
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 7834
+          "value": 7970
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 7868
+          "value": 7967
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 7851
+          "value": 7924
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 7688
+          "value": 7698
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 8025
+          "value": 8081
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 8045
+          "value": 8103
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 8133
+          "value": 8208
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 8200
+          "value": 8249
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 8105
+          "value": 8117
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 8088
+          "value": 8102
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 8123
+          "value": 8145
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 8172
+          "value": 8230
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 8224
+          "value": 8214
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 8252
         }
       ]
     },
@@ -579,11 +579,6 @@
       "name": "Total new housing",
       "cdid": "MVL9",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 4047
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -657,107 +652,112 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 3976
+          "value": 3980
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 3979
+          "value": 3971
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 4011
+          "value": 3996
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 4044
+          "value": 4014
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 3976
+          "value": 3962
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 3956
+          "value": 3930
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 3879
+          "value": 3901
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 3934
+          "value": 3964
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 4075
+          "value": 4021
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 3886
+          "value": 3865
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 3762
+          "value": 3739
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 3771
+          "value": 3767
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 3643
+          "value": 3632
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 3710
+          "value": 3685
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 3773
+          "value": 3738
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 3698
+          "value": 3678
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 3743
+          "value": 3768
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 3663
+          "value": 3619
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 3587
+          "value": 3491
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 3476
+          "value": 3393
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 3423
+          "value": 3376
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 3454
         }
       ]
     },
@@ -766,11 +766,6 @@
       "name": "Public Housing (New)",
       "cdid": "MV3W",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 700
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -844,7 +839,7 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 542
+          "value": 543
         },
         {
           "period": "Feb 2025",
@@ -854,7 +849,7 @@
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 512
+          "value": 509
         },
         {
           "period": "Apr 2025",
@@ -864,87 +859,92 @@
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 522
+          "value": 525
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 519
+          "value": 520
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 536
+          "value": 534
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 534
+          "value": 541
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 546
+          "value": 577
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 537
+          "value": 525
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 466
+          "value": 461
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 467
+          "value": 463
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 453
+          "value": 439
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 434
+          "value": 421
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 449
+          "value": 440
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 454
+          "value": 432
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 434
+          "value": 404
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 370
+          "value": 342
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 391
+          "value": 366
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 359
+          "value": 341
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 349
+          "value": 355
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 370
         }
       ]
     },
@@ -953,11 +953,6 @@
       "name": "Private Housing (New)",
       "cdid": "MV3X",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 3348
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -1031,57 +1026,57 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 3433
+          "value": 3436
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 3439
+          "value": 3430
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 3499
+          "value": 3487
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 3522
+          "value": 3492
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 3455
+          "value": 3436
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 3437
+          "value": 3409
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 3343
+          "value": 3367
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 3400
+          "value": 3423
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 3528
+          "value": 3443
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 3349
+          "value": 3340
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 3296
+          "value": 3279
         },
         {
           "period": "Dec 2025",
@@ -1091,47 +1086,52 @@
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 3190
+          "value": 3192
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 3275
+          "value": 3263
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 3323
+          "value": 3298
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 3244
+          "value": 3245
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 3309
+          "value": 3364
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 3293
+          "value": 3277
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 3196
+          "value": 3125
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 3116
+          "value": 3052
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 3074
+          "value": 3020
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 3084
         }
       ]
     },
@@ -1140,11 +1140,6 @@
       "name": "Infrastructure",
       "cdid": "MV3Y",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 3186
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -1218,107 +1213,112 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 2921
+          "value": 2916
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 2928
+          "value": 2918
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 3001
+          "value": 2991
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 2977
+          "value": 2985
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 3022
+          "value": 3036
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 2930
+          "value": 2956
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 2864
+          "value": 2875
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 2871
+          "value": 2918
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 2790
+          "value": 2797
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 2780
+          "value": 2776
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 2761
+          "value": 2780
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 2765
+          "value": 2780
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 2708
+          "value": 2724
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 2715
+          "value": 2720
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 2774
+          "value": 2766
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 2784
+          "value": 2748
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 2795
+          "value": 2739
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 2858
+          "value": 2778
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 2905
+          "value": 2808
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 2871
+          "value": 2788
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 2964
+          "value": 2861
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 2901
         }
       ]
     },
@@ -1327,11 +1327,6 @@
       "name": "Public Other",
       "cdid": "MV3Z",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 1015
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -1405,77 +1400,77 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 1141
+          "value": 1137
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 1162
+          "value": 1159
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 1152
+          "value": 1151
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 1137
+          "value": 1133
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 1152
+          "value": 1153
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 1161
+          "value": 1143
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 1133
+          "value": 1139
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 1161
+          "value": 1168
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 1153
+          "value": 1162
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 1156
+          "value": 1178
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 1125
+          "value": 1138
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 1171
+          "value": 1186
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 1122
+          "value": 1134
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 1114
+          "value": 1121
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 1102
+          "value": 1100
         },
         {
           "period": "Apr 2026",
@@ -1485,27 +1480,32 @@
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 1073
+          "value": 1059
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 1025
+          "value": 1046
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 997
+          "value": 1018
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 983
+          "value": 1008
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 989
+          "value": 1025
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 988
         }
       ]
     },
@@ -1514,11 +1514,6 @@
       "name": "Industrial",
       "cdid": "MV42",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 656
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -1597,12 +1592,12 @@
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 758
+          "value": 757
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 772
+          "value": 774
         },
         {
           "period": "Apr 2025",
@@ -1612,17 +1607,17 @@
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 761
+          "value": 759
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 765
+          "value": 770
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 735
+          "value": 733
         },
         {
           "period": "Aug 2025",
@@ -1632,67 +1627,72 @@
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 724
+          "value": 721
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 743
+          "value": 737
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 721
+          "value": 719
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 702
+          "value": 704
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 711
+          "value": 712
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 703
+          "value": 708
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 689
+          "value": 688
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 692
+          "value": 697
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 669
+          "value": 665
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 672
+          "value": 687
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 698
+          "value": 713
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 690
+          "value": 705
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 717
+          "value": 729
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 718
         }
       ]
     },
@@ -1701,11 +1701,6 @@
       "name": "Commercial",
       "cdid": "MV43",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 2408
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -1779,107 +1774,112 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 2088
+          "value": 2086
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 2015
+          "value": 2014
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 1979
+          "value": 1984
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 1981
+          "value": 1978
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 2016
+          "value": 2015
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 1976
+          "value": 1995
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 2013
+          "value": 2043
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 1992
+          "value": 2016
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 2049
+          "value": 2120
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 1922
+          "value": 2033
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 1952
+          "value": 2003
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 1946
+          "value": 1985
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 1937
+          "value": 1972
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 1890
+          "value": 1925
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 2001
+          "value": 2016
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 2027
+          "value": 2077
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 2014
+          "value": 2038
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 2047
+          "value": 2014
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 1997
+          "value": 1972
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 2017
+          "value": 1972
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 2031
+          "value": 1986
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 1998
         }
       ]
     },
@@ -1888,11 +1888,6 @@
       "name": "Housing repair & maintenance",
       "cdid": "MV47",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 3854
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -1966,107 +1961,112 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 3880
+          "value": 3896
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 3933
+          "value": 3944
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 3960
+          "value": 3978
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 4011
+          "value": 4032
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 4004
+          "value": 3974
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 4097
+          "value": 4127
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 4335
+          "value": 4370
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 4171
+          "value": 4175
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 4108
+          "value": 4207
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 4153
+          "value": 4248
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 4091
+          "value": 4149
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 4078
+          "value": 4074
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 4223
+          "value": 4253
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 4245
+          "value": 4276
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 4293
+          "value": 4330
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 4320
+          "value": 4355
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 4236
+          "value": 4276
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 4283
+          "value": 4303
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 4320
+          "value": 4344
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 4367
+          "value": 4431
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 4417
+          "value": 4468
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 4424
         }
       ]
     },
@@ -2075,11 +2075,6 @@
       "name": "Non-housing repair & maintenance",
       "cdid": "MV48",
       "values": [
-        {
-          "period": "Oct 2023",
-          "periodKey": "2023-oct",
-          "value": 3505
-        },
         {
           "period": "Nov 2023",
           "periodKey": "2023-nov",
@@ -2153,107 +2148,112 @@
         {
           "period": "Jan 2025",
           "periodKey": "2025-jan",
-          "value": 3655
+          "value": 3649
         },
         {
           "period": "Feb 2025",
           "periodKey": "2025-feb",
-          "value": 3699
+          "value": 3689
         },
         {
           "period": "Mar 2025",
           "periodKey": "2025-mar",
-          "value": 3675
+          "value": 3659
         },
         {
           "period": "Apr 2025",
           "periodKey": "2025-apr",
-          "value": 3749
+          "value": 3743
         },
         {
           "period": "May 2025",
           "periodKey": "2025-may",
-          "value": 3623
+          "value": 3627
         },
         {
           "period": "Jun 2025",
           "periodKey": "2025-jun",
-          "value": 3691
+          "value": 3690
         },
         {
           "period": "Jul 2025",
           "periodKey": "2025-jul",
-          "value": 3655
+          "value": 3663
         },
         {
           "period": "Aug 2025",
           "periodKey": "2025-aug",
-          "value": 3696
+          "value": 3701
         },
         {
           "period": "Sep 2025",
           "periodKey": "2025-sep",
-          "value": 3726
+          "value": 3763
         },
         {
           "period": "Oct 2025",
           "periodKey": "2025-oct",
-          "value": 3716
+          "value": 3719
         },
         {
           "period": "Nov 2025",
           "periodKey": "2025-nov",
-          "value": 3759
+          "value": 3775
         },
         {
           "period": "Dec 2025",
           "periodKey": "2025-dec",
-          "value": 3610
+          "value": 3624
         },
         {
           "period": "Jan 2026",
           "periodKey": "2026-jan",
-          "value": 3801
+          "value": 3828
         },
         {
           "period": "Feb 2026",
           "periodKey": "2026-feb",
-          "value": 3800
+          "value": 3827
         },
         {
           "period": "Mar 2026",
           "periodKey": "2026-mar",
-          "value": 3840
+          "value": 3877
         },
         {
           "period": "Apr 2026",
           "periodKey": "2026-apr",
-          "value": 3880
+          "value": 3894
         },
         {
           "period": "May 2026",
           "periodKey": "2026-may",
-          "value": 3870
+          "value": 3842
         },
         {
           "period": "Jun 2026",
           "periodKey": "2026-jun",
-          "value": 3805
+          "value": 3800
         },
         {
           "period": "Jul 2026",
           "periodKey": "2026-jul",
-          "value": 3803
+          "value": 3801
         },
         {
           "period": "Aug 2026",
           "periodKey": "2026-aug",
-          "value": 3805
+          "value": 3799
         },
         {
           "period": "Sep 2026",
           "periodKey": "2026-sep",
-          "value": 3807
+          "value": 3746
+        },
+        {
+          "period": "Oct 2026",
+          "periodKey": "2026-oct",
+          "value": 3828
         }
       ]
     }
