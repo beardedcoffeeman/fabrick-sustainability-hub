@@ -47,8 +47,8 @@
     "date": "2026-01-30",
     "status": "consultation",
     "category": "reporting",
-    "description": "The FCA consulted (30 January to 20 March 2026) on requiring listed issuers to disclose against the UK SRS, replacing current climate disclosure rules. A policy statement is expected in autumn 2026, with mandatory UK SRS S2 climate reporting for around 500 listed companies applying to accounting periods from 1 January 2027.",
-    "impact": "Listed construction companies should prepare to disclose against UK SRS and build Scope 3 supply-chain data systems ahead of the expected 1 January 2027 start.",
+    "description": "Following CP26/5, the FCA published Policy Statement PS26/19 on 30 September 2026, finalising rules requiring listed issuers to disclose against UK SRS. The regime is 'comply or explain' (not mandatory), including for UK SRS S2 climate and Scope 3, applying to accounting periods beginning 1 January 2027 with first reporting in 2028. Transitional relief applies (one year for Scope 3, two years for S1).",
+    "impact": "Listed construction companies should prepare to disclose against UK SRS on a comply-or-explain basis and build Scope 3 supply-chain data systems ahead of accounting periods from 1 January 2027.",
     "affectedRoles": [
       "developer",
       "manufacturer",
@@ -116,10 +116,10 @@
     "id": "uk-srs-mandatory",
     "title": "UK SRS - Mandatory FCA Rules Expected",
     "date": "2026-10-01",
-    "status": "upcoming",
+    "status": "active",
     "category": "reporting",
-    "description": "FCA expected to finalise mandatory sustainability reporting rules for large listed companies in autumn 2026, applying for accounting periods from January 2027. Scope 3 emissions reporting included.",
-    "impact": "All major construction companies must prepare Scope 3 supply chain data. Material manufacturers will face data requests from clients.",
+    "description": "FCA published Policy Statement PS26/19 on 30 September 2026, finalising rules aligning listed issuers' sustainability disclosures with UK SRS. The regime is 'comply or explain' (not mandatory), including for UK SRS S2 climate and Scope 3 data, applying to accounting periods beginning 1 January 2027 with first reporting in 2028. One-year transitional relief applies to Scope 3 and two-year relief to S1.",
+    "impact": "Major construction companies should prepare Scope 3 supply-chain data and disclosures on a comply-or-explain basis for accounting periods from January 2027.",
     "affectedRoles": [
       "manufacturer",
       "developer"
@@ -129,10 +129,10 @@
     "id": "cbam-registration",
     "title": "UK CBAM - Importer Registration Opens",
     "date": "2026-10-01",
-    "status": "upcoming",
+    "status": "active",
     "category": "trade",
-    "description": "Importers of steel, aluminium, cement, ceramics, and fertiliser must register ahead of the UK Carbon Border Adjustment Mechanism launch in January 2027. A minimum registration threshold of \u00a350,000 of relevant imports applies (raised from the originally proposed \u00a310,000).",
-    "impact": "Importers should assess whether they exceed the \u00a350,000 threshold, understand the carbon content of their supply chain, and prepare reporting systems.",
+    "description": "Importer registration for the UK CBAM opened in October 2026 ahead of the 1 January 2027 launch. Importers of steel, aluminium, cement, ceramics, and fertiliser must register where they exceed the minimum threshold of GBP 50,000 of relevant imports (raised from the originally proposed GBP 10,000).",
+    "impact": "Importers exceeding the GBP 50,000 threshold should ensure they have completed registration and have reporting systems in place now that CBAM is live.",
     "affectedRoles": [
       "manufacturer",
       "contractor"
@@ -142,10 +142,10 @@
     "id": "cbam-launch",
     "title": "UK CBAM - Full Launch",
     "date": "2027-01-01",
-    "status": "future",
+    "status": "active",
     "category": "trade",
-    "description": "UK Carbon Border Adjustment Mechanism launches. Carbon levy on imports of steel, aluminium, cement, ceramics, hydrogen, electricity, and glass. Based on actual or default emission values.",
-    "impact": "Imported construction materials face carbon pricing. UK domestic manufacturers may gain competitive advantage. Material costs for imported steel/aluminium likely to rise.",
+    "description": "UK Carbon Border Adjustment Mechanism launched on 1 January 2027, legislated via Finance Act 2026 (Schedule 17). Carbon levy on imports of steel, aluminium, cement, ceramics, hydrogen, electricity, and glass, based on actual or default emission values.",
+    "impact": "Imported construction materials now face carbon pricing; importers must account for CBAM liabilities and UK domestic manufacturers may gain competitive advantage.",
     "affectedRoles": [
       "manufacturer",
       "contractor"
@@ -162,20 +162,6 @@
     "affectedRoles": [
       "developer",
       "architect"
-    ]
-  },
-  {
-    "id": "uk-srs-first-reports",
-    "title": "UK SRS - First Mandatory Reports Due",
-    "date": "2027-04-01",
-    "status": "future",
-    "category": "reporting",
-    "description": "First mandatory sustainability reports due from large listed companies for accounting periods starting January 2027. Scope 1, 2, and 3 emissions reporting required.",
-    "impact": "Construction companies must have emissions data systems in place. Supply chain data requests will cascade to subcontractors and manufacturers.",
-    "affectedRoles": [
-      "manufacturer",
-      "developer",
-      "contractor"
     ]
   },
   {
@@ -197,8 +183,8 @@
     "date": "2027-04-01",
     "status": "future",
     "category": "reporting",
-    "description": "All developments including small sites must deliver minimum 10% biodiversity net gain, measured using the statutory biodiversity metric. Two-year transition period from February 2024 mandate for major sites.",
-    "impact": "All developers must factor BNG costs and land requirements into project feasibility. Habitat banking market growing rapidly.",
+    "description": "DEFRA's 15 April 2026 response to its consultation on BNG for minor, medium and brownfield development introduces a new area-based exemption for sites under 0.2 hectares, expected to remove more than half of the smallest planning applications from mandatory BNG. DEFRA will not make most proposed small-sites-metric revisions. Remaining developments must deliver minimum 10% BNG using the statutory metric.",
+    "impact": "Developers should check whether sites fall under the new 0.2ha exemption, and otherwise factor BNG costs and land requirements into project feasibility.",
     "affectedRoles": [
       "developer",
       "architect"
@@ -210,11 +196,25 @@
     "date": "2027-07-01",
     "status": "future",
     "category": "energy",
-    "description": "EPCs move from a single headline rating to four metrics (energy cost, fabric performance, heating system, smart readiness) calculated with the Home Energy Model. Partial government response published 21 January 2026; launch was delayed in March 2026 from October 2026 to the second half of 2027, with the exact date due to be agreed by summer 2026.",
-    "impact": "Landlords, developers and assessors should plan for the four-metric EPC regime and HEM-based assessments arriving during 2027.",
+    "description": "EPCs move from a single headline rating to four metrics (fabric performance, heating system, and smart readiness in Bands A-G, plus energy cost in GBP) calculated with the Home Energy Model. DESNZ published its full government response on 16 December 2026 confirming the reform, with launch targeted for the second half of 2027 and full methodology to follow in 2027.",
+    "impact": "Landlords, developers and assessors should plan for the four-metric EPC regime and HEM-based assessments arriving in the second half of 2027.",
     "affectedRoles": [
       "developer",
       "architect",
+      "contractor"
+    ]
+  },
+  {
+    "id": "uk-srs-first-reports",
+    "title": "UK SRS - First Mandatory Reports Due",
+    "date": "2028-01-01",
+    "status": "future",
+    "category": "reporting",
+    "description": "First sustainability reports due from large listed companies on a 'comply or explain' basis for accounting periods beginning January 2027, with first reporting in 2028. Scope 1, 2, and 3 reporting covered, subject to one-year transitional relief for Scope 3 and two-year relief for S1.",
+    "impact": "Construction companies should have emissions data systems in place, as supply-chain data requests will cascade to subcontractors and manufacturers ahead of 2028 reporting.",
+    "affectedRoles": [
+      "manufacturer",
+      "developer",
       "contractor"
     ]
   },
@@ -224,7 +224,7 @@
     "date": "2028-01-01",
     "status": "future",
     "category": "carbon",
-    "description": "Expected introduction of mandatory whole-life carbon reporting and embodied carbon limits for buildings over 1,000m\u00b2. Will require A1-A5 reporting at planning stage and whole-life (A-C) at completion.",
+    "description": "Expected introduction of mandatory whole-life carbon reporting and embodied carbon limits for buildings over 1,000m². Will require A1-A5 reporting at planning stage and whole-life (A-C) at completion.",
     "impact": "Material selection becomes carbon-critical. Low-carbon specification, design for disassembly, and material passports will become standard practice.",
     "affectedRoles": [
       "developer",
@@ -254,8 +254,8 @@
     "date": "2030-10-01",
     "status": "upcoming",
     "category": "energy",
-    "description": "Government response published 21 January 2026 confirming privately rented homes in England and Wales must meet the equivalent of EPC C by a single compliance date of 1 October 2030. A dual-metric standard applies (fabric performance first, then a heating-system or smart-readiness standard), with a raised cost cap of \u00a310,000 and 10-year exemption validity. Legislation to follow, with a statutory instrument aimed to come into force in 2027.",
-    "impact": "Landlords should plan retrofits now to meet EPC C by 1 October 2030, budgeting up to the \u00a310,000 cost cap and prioritising fabric-first improvements.",
+    "description": "Government response published 21 January 2026 confirming privately rented homes in England and Wales must meet the equivalent of EPC C by a single compliance date of 1 October 2030. A dual-metric standard applies (fabric performance first, then a heating-system or smart-readiness standard), with a raised cost cap of £10,000 and 10-year exemption validity. Legislation to follow, with a statutory instrument aimed to come into force in 2027.",
+    "impact": "Landlords should plan retrofits now to meet EPC C by 1 October 2030, budgeting up to the £10,000 cost cap and prioritising fabric-first improvements.",
     "affectedRoles": [
       "developer",
       "contractor",
